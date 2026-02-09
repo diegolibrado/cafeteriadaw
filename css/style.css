@@ -1,0 +1,125 @@
+body{
+    margin:0px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    
+}
+#fondo{
+    background-image: url("../img/granoscafe.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+@font-face {
+    font-family: "cafe";
+    src: url("../fonts/cafe.ttf");
+}
+/*Header*/
+.cabecera{
+    font-family: "cafe";
+    font-size: 60px;
+}
+.header{
+    background-color: #5c3c2e;
+    color: white;
+    padding: 20px;
+}
+.menu a{
+    display: inline-block;
+    margin:5px;
+    padding: 8px 12px;
+    background-color: #7a523a;
+    color: white;
+    text-decoration: none;
+}
+/*Banner*/
+.banner img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+/*Cards*/
+.producto{
+    padding: 40px;
+}
+.card{
+    display: inline-block;
+    width: 220px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+.card img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+/*CSS del Formulario*/
+/*ID (elementos unicos)*/
+#titulo{
+    margin-top: 0px;
+    text-align: center;
+    color: #5c3c2e;
+    background:whitesmoke;
+    padding: 15px;
+}
+#formulario{
+    width: 600px;
+    margin: 20px auto;
+    background-color: rgb(243, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+}
+/*CLASES DEL FORMULARIO*/
+.seccion{
+    border: 2px solid #2ba2f2;
+    background-color: #f8fbff;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+.seccion legend{
+    color: #2ba2f2;
+    font-weight: bold;
+}
+.Campo{
+    margin-top: 10px;
+    display: block;
+}
+.entrada{
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/*Botones*/
+.boton{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-family: "cafe";
+    font-size: 40px;
+}
+.enviar{
+    background-color: #27ae60;
+}
+.borrar{
+    background-color: #e74c3c;
+}
+.boton:hover{
+    opacity: 0.8;
+}
+#botones{
+    text-align: center;
+    margin-top: 15px;
+}
+
+/*Footer*/
+.footer{
+    background-color: #5c3c2e;
+    color: white;
+    padding: 15px;
+}
